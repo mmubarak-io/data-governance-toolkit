@@ -55,6 +55,12 @@ The ROPA register with the synthetic **SoukNova** example filled in - note how a
 2. **Copy** it and fill the `[bracketed]` fields - every template ships with a field-by-field guide.
 3. **Review** the completed artefact with your DPO / legal function before relying on it.
 
+## Data architecture review skill
+
+Use the [data architecture review skill](.agents/skills/data-architecture-review/SKILL.md) to turn vague data requirements into testable questions and check when an architecture decision should be revisited.
+
+In Codex, open this repository and ask: `Use $data-architecture-review to review this proposal and its ADRs.` For another Agent Skills-compatible assistant, import or copy the whole [skill folder](.agents/skills/data-architecture-review) using that assistant's skill setup. Try the [worked example](.agents/skills/data-architecture-review/references/worked-example.md) with a sample pipeline proposal.
+
 ## Frameworks covered
 
 `GDPR (EU 2016/679)` · `UAE PDPL (Federal Decree-Law No. 45 of 2021)` · `EU AI Act (Regulation 2024/1689)`
